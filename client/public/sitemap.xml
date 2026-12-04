@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>http://localhost:5173/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>http://localhost:5173/about</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>http://localhost:5173/team</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>http://localhost:5173/experiences</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>http://localhost:5173/projects</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>http://localhost:5173/impact</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>http://localhost:5173/journal</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>http://localhost:5173/partners</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>http://localhost:5173/join</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>http://localhost:5173/contact</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://esen-ambassadors.vercel.app/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://esen-ambassadors.vercel.app/about</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://esen-ambassadors.vercel.app/team</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://esen-ambassadors.vercel.app/experiences</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://esen-ambassadors.vercel.app/projects</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://esen-ambassadors.vercel.app/impact</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://esen-ambassadors.vercel.app/journal</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://esen-ambassadors.vercel.app/partners</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://esen-ambassadors.vercel.app/join</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://esen-ambassadors.vercel.app/contact</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>

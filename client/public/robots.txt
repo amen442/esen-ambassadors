@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin
 
-Sitemap: https://REPLACE-WITH-PRODUCTION-DOMAIN/sitemap.xml
+Sitemap: https://esen-ambassadors.vercel.app/sitemap.xml
